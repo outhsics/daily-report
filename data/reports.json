@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月02日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "Tell HN: Warren Buffet Dies at 96",
+            "link": "https://news.ycombinator.com/item?id=50722441",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Warren Buffett has died",
+            "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+            "source": "Hacker News"
+          },
+          {
+            "title": "The Moat Is Sinking",
+            "link": "https://sharamp.com/personal/moat/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+            "link": "https://caveman.so/news/introducing-caveling-2-mini",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Jovial J73 Compiler",
+            "link": "https://github.com/Zaneham/jovial-compiler",
+            "source": "Hacker News"
+          },
+          {
+            "title": "The cost of a story, and how it’s gone since we removed the paywall",
+            "link": "https://www.sltrib.com/annual-report-2026/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "GTA 6 and the weaponization of copyright",
+            "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Unnatural Maths",
+            "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+            "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+            "link": "https://spectrum.ieee.org/sram-memory-z2ram",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "The unfolding Jensen Huang scandal: a timeline",
+            "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "You can now use Claude by talking to your Apple Watch",
+            "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+            "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+            "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "There’s a lot of open-source robotics data all of a sudden",
+            "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+            "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Meta’s Muse Charm is officially on sale",
+            "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+            "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+            "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+            "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Congress passed a giant infrastructure bill",
+            "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+            "source": "The Verge"
+          },
+          {
+            "title": "Jensen Huang’s congressional gauntlet is just getting started",
+            "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+            "source": "The Verge"
+          },
+          {
+            "title": "Itch.io announces indie game festival after Steam cancellation",
+            "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+            "source": "The Verge"
+          },
+          {
+            "title": "Google will allow you to opt out of AI training without losing your search history",
+            "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+            "source": "The Verge"
+          },
+          {
+            "title": "Best Buy is selling physical movies in stores again",
+            "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月01日",
     "sections": [
       {
