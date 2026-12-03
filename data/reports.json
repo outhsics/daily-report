@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月03日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "After a year of tinkering, my factory is finally running smoothly",
+            "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+            "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+            "source": "Hacker News"
+          },
+          {
+            "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+            "link": "https://therightsmonster.org/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+            "link": "https://guitarist.tools",
+            "source": "Hacker News"
+          },
+          {
+            "title": "The Uberization of Software",
+            "link": "https://lsrx.net/blog/the-uberization-of-software",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Anthropic and OpenAI should release their secret internal models",
+            "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+            "source": "Hacker News"
+          },
+          {
+            "title": "OpenSSH Post-Quantum Cryptography",
+            "link": "https://www.openssh.org/pq.html",
+            "source": "Hacker News"
+          },
+          {
+            "title": "What to Make of the NSA Advisory",
+            "link": "https://words.filippo.io/nsa-advisory/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Truss: A programming language optimized for agent-written software",
+            "link": "https://github.com/finiteloop/truss",
+            "source": "Hacker News"
+          },
+          {
+            "title": "NPM crossed 1T monthly downloads in September",
+            "link": "https://jonchurch.com/npm-global-trend/",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+            "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+            "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+            "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+            "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+            "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+            "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "AWS is making Anthropic Claude available on-premises for the first time",
+            "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+            "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Motional goes driverless in Las Vegas",
+            "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+            "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+            "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+            "source": "The Verge"
+          },
+          {
+            "title": "The iPhone Duo might have more hinge issues",
+            "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+            "source": "The Verge"
+          },
+          {
+            "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+            "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+            "source": "The Verge"
+          },
+          {
+            "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+            "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+            "source": "The Verge"
+          },
+          {
+            "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+            "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月02日",
     "sections": [
       {
