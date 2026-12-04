@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月04日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
+            "link": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
+            "source": "Hacker News"
+          },
+          {
+            "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+            "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+            "source": "Hacker News"
+          },
+          {
+            "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+            "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Honeypots that hack the hacking agent back",
+            "link": "https://github.com/NebuSec/ArtexPot",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Redmond WA Police secretly implemented AI mass surveillance",
+            "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+            "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+            "source": "Hacker News"
+          },
+          {
+            "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+            "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+            "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "NixOS 26.11",
+            "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Flux 3.1 Image",
+            "link": "https://bfl.ai/blog/flux-3-1",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+            "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "The most important indicator in AI hasn’t turned red yet",
+            "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+            "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+            "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+            "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+            "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+            "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Dew’s new web browser is an Arc alternative with AI agents",
+            "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+            "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+            "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Silicon Valley, is this your king?",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+            "source": "The Verge"
+          },
+          {
+            "title": "Rumors of the encryption AI apocalypse keep coming",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+            "source": "The Verge"
+          },
+          {
+            "title": "9 big moments from Jensen Huang’s hearing",
+            "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+            "source": "The Verge"
+          },
+          {
+            "title": "Congress to Jensen: Seriously?",
+            "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+            "source": "The Verge"
+          },
+          {
+            "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+            "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月03日",
     "sections": [
       {
