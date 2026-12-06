@@ -1,6 +1,92 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月06日",
+    "sections": [
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+            "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+            "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Jensen Huang does not recall",
+            "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+            "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+            "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+            "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+            "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+            "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "The biggest obstacle to runaway AI is paying for compute",
+            "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+            "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+            "source": "The Verge"
+          },
+          {
+            "title": "Yo, one of the most pointless apps ever, is back",
+            "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+            "source": "The Verge"
+          },
+          {
+            "title": "Fortnite launches its ‘next era’ with a new way to play",
+            "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+            "source": "The Verge"
+          },
+          {
+            "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+            "source": "The Verge"
+          },
+          {
+            "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+            "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月05日",
     "sections": [
       {
