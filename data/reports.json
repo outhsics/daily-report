@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月07日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "French chateau owner takes Google to court over fake reviews",
+            "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+            "link": "https://twitter.com/game00dev/status/2129709935953076495",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+            "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Show HN: German Enigma Machine Walkthrough",
+            "link": "https://raemond.com/enigma/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+            "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+            "link": "https://github.com/matu6968/open-mt7601u-fw",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+            "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+            "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+            "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+            "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+            "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+            "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+            "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+            "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+            "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+            "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Jensen Huang does not recall",
+            "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+            "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+            "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+            "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Apple could build an App Store for AI agents",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+            "source": "The Verge"
+          },
+          {
+            "title": "The uncredited father of the CD has died",
+            "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+            "source": "The Verge"
+          },
+          {
+            "title": "YouTube is demonetizing AI music",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+            "source": "The Verge"
+          },
+          {
+            "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+            "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+            "source": "The Verge"
+          },
+          {
+            "title": "There are too many yearly app recaps",
+            "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月06日",
     "sections": [
       {
