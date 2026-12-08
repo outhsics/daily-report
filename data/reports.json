@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月08日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "Beyond the Theorem Economy",
+            "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+            "source": "Hacker News"
+          },
+          {
+            "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+            "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+            "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+            "link": "https://cohere.com/blog/transcribe-2",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Disruption with GitHub Actions",
+            "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+            "link": "https://defyallchallenges.com/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Show HN: A map of where your savings would last a lifetime",
+            "link": "https://wheretoretire.app",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Thank You HN: Six Years of Mathematics",
+            "link": "https://news.ycombinator.com/item?id=50798828",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Ask HN: Is Learning a Waste of Time?",
+            "link": "https://news.ycombinator.com/item?id=50797973",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+            "link": "https://www.runconverge.com/careers/product-engineer",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Instinct and DoorDash team up for agent-led deliveries",
+            "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+            "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Suno wants to redefine what counts as AI-generated music with new label",
+            "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+            "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+            "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Cohere updates its open source transcription model, launches a nano version",
+            "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+            "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+            "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+            "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+            "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+            "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+            "source": "The Verge"
+          },
+          {
+            "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+            "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+            "source": "The Verge"
+          },
+          {
+            "title": "The Verge’s 2026 fitness and wellness gift guide",
+            "link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+            "source": "The Verge"
+          },
+          {
+            "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+            "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+            "source": "The Verge"
+          },
+          {
+            "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+            "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月07日",
     "sections": [
       {
