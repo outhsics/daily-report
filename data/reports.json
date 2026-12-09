@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月09日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "After the Lead Detonation in Iowa",
+            "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+            "source": "Hacker News"
+          },
+          {
+            "title": "What are OnlyFans creators really selling?",
+            "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+            "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Vega",
+            "link": "https://www.nianticspatial.com/blog/vega",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Why I worry about superhuman AI persuasion",
+            "link": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Copilot Fusion",
+            "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+            "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Frank Miller has died",
+            "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Nano Banana 3",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "State of AI, 2026",
+            "link": "https://openrouter.ai/state-of-ai/2026",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+            "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+            "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+            "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+            "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+            "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+            "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+            "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+            "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+            "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nori launches an AI agent to help families manage their everyday lives",
+            "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+            "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+            "source": "The Verge"
+          },
+          {
+            "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+            "source": "The Verge"
+          },
+          {
+            "title": "Apple’s robot HomeView may launch next year",
+            "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+            "source": "The Verge"
+          },
+          {
+            "title": "Brand-new PS5 games can ship on disc in 2028",
+            "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+            "source": "The Verge"
+          },
+          {
+            "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+            "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月08日",
     "sections": [
       {
