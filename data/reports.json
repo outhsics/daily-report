@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月10日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "Google AI Ultra plan in eligible coding agents",
+            "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Zerostack Client SDK – the Unix-like library for building agents",
+            "link": "https://crates.io/crates/zerostack-client-sdk",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+            "link": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Nvidia 10Q",
+            "link": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+            "link": "https://nearauth.ai/continuous-authentication",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+            "link": "https://olo-desktop.com/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "After Oakland installed classroom air purifiers, kids missed less school",
+            "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+            "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+            "source": "Hacker News"
+          },
+          {
+            "title": ".NET Framework flaw lets unauthenticated attackers run code",
+            "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+            "source": "Hacker News"
+          },
+          {
+            "title": "How much water and electricity does AI use?",
+            "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Former product chief at X launches trust infrastructure startup called Foil",
+            "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+            "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+            "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+            "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+            "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "AI’s Jevons paradox may be losing steam",
+            "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+            "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+            "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+            "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+            "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+            "source": "The Verge"
+          },
+          {
+            "title": "Dune: Part Three ends the trilogy in breathtaking form",
+            "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+            "source": "The Verge"
+          },
+          {
+            "title": "Just how shady is Trump’s Nvidia stock?",
+            "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+            "source": "The Verge"
+          },
+          {
+            "title": "The Verge’s 2026 gift guide for dads",
+            "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+            "source": "The Verge"
+          },
+          {
+            "title": "Here are the shipping deadlines to send your holiday gifts on time",
+            "link": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月09日",
     "sections": [
       {
