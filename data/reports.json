@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月11日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+            "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+            "link": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Bring back netbooks please",
+            "link": "https://jetgirl.art/bring-back-netbooks-please/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+            "link": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Visualizing code helps a lot",
+            "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+            "source": "Hacker News"
+          },
+          {
+            "title": "GitLab pushes a prompt injection to every instance",
+            "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "MyTcl Is a Tcl/Tk IDE",
+            "link": "https://wiki.tcl-lang.org/page/MyTcl+2",
+            "source": "Hacker News"
+          },
+          {
+            "title": "German restaurant serves up the full grandma experience",
+            "link": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Attention really is all you need",
+            "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
+            "source": "Hacker News"
+          },
+          {
+            "title": "How Boom Supersonic is building a jet engine from scratch [video]",
+            "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+            "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Google engineer resigns over ‘reckless pace of AI development’",
+            "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Gemini in Chrome can now automatically apply saved AI skills",
+            "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Instinct brings its AI agent to Google Messages with RCS support",
+            "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+            "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+            "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+            "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+            "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+            "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nvidia just issued a slew of new warnings about problems with its business",
+            "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+            "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+            "source": "The Verge"
+          },
+          {
+            "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+            "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+            "source": "The Verge"
+          },
+          {
+            "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+            "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+            "source": "The Verge"
+          },
+          {
+            "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+            "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+            "source": "The Verge"
+          },
+          {
+            "title": "The FCC has failed to whack DJI’s latest mole",
+            "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月10日",
     "sections": [
       {
