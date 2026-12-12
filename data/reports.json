@@ -1,6 +1,92 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月12日",
+    "sections": [
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+            "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+            "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+            "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Jensen Huang had another bad day in Congress",
+            "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+            "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nvidia’s stock gives back its Huang bump entirely",
+            "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+            "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Google engineer resigns over ‘reckless pace of AI development’",
+            "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Gemini in Chrome can now automatically apply saved AI skills",
+            "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Instinct brings its AI agent to Google Messages with RCS support",
+            "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+            "source": "The Verge"
+          },
+          {
+            "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+            "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+            "source": "The Verge"
+          },
+          {
+            "title": "Matic is making a robot with arms",
+            "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+            "source": "The Verge"
+          },
+          {
+            "title": "The Verge’s 2026 holiday gift guide",
+            "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+            "source": "The Verge"
+          },
+          {
+            "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+            "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月11日",
     "sections": [
       {
