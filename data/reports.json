@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月17日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "CU scientists discover first new land mammal from the US in 8 decades",
+            "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+            "source": "Hacker News"
+          },
+          {
+            "title": "I don't want your goddamn Claude output",
+            "link": "https://news.ycombinator.com/item?id=50927814",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+            "link": "https://wisdomtable.ai/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "OpenCode – Degraded Performance",
+            "link": "https://opencode.ai/status/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Muse Ember 1.1",
+            "link": "https://dev.meta.ai/models/muse-ember",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Evaluating AI agents on open-ended computer architecture design",
+            "link": "https://arxiv.org/abs/2612.21142",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Gemini Live 1 and Gemini Live Duplex 1",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Own Your Phone Initiative",
+            "link": "https://www.ownyourphone.org/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Upcoming Critical PHP Security Release",
+            "link": "https://www.php.net/archive/2026.php",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Xorg-Server 26.1.0",
+            "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Google launches Titanium, its first dedicated frontier cyber model",
+            "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "State AGs say they don’t need new laws to rein in frontier AI",
+            "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "The unfolding Jensen Huang scandal: a timeline",
+            "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Muse arrives on Meta AI glasses in the US",
+            "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+            "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+            "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+            "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+            "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+            "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+            "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "This compact 45W power bank with two built-in cables is down to $30",
+            "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+            "source": "The Verge"
+          },
+          {
+            "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+            "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+            "source": "The Verge"
+          },
+          {
+            "title": "Alexa is coming to the Amazon Photos app",
+            "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+            "source": "The Verge"
+          },
+          {
+            "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+            "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+            "source": "The Verge"
+          },
+          {
+            "title": "I tested several cases for the Switch 2 and these are the best",
+            "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月16日",
     "sections": [
       {
