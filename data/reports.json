@@ -1,6 +1,92 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月19日",
+    "sections": [
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+            "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+            "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+            "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI adds live video chat to ChatGPT",
+            "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Thinking Machines launches its real-time AI model in limited preview",
+            "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+            "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+            "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Mercor acknowledges customers paused projects after security incident",
+            "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+            "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+            "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+            "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+            "source": "The Verge"
+          },
+          {
+            "title": "ChatGPT’s Skydive voice control is now on Windows",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+            "source": "The Verge"
+          },
+          {
+            "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+            "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+            "source": "The Verge"
+          },
+          {
+            "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+            "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+            "source": "The Verge"
+          },
+          {
+            "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+            "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月18日",
     "sections": [
       {
