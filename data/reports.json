@@ -7,6 +7,147 @@
         "name": "Hacker News",
         "items": [
           {
+            "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+            "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+            "source": "Hacker News"
+          },
+          {
+            "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+            "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Google confirms sign-in requirement for extensive search results",
+            "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Show HN: A web browser for going down rabbit holes",
+            "link": "https://news.ycombinator.com/item?id=50975131",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Can Archives Remain Open in the Age of AI?",
+            "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "TypeScript's new Content Mapper API is a big deal",
+            "link": "https://colinhacks.com/essays/typescript-content-mappers",
+            "source": "Hacker News"
+          },
+          {
+            "title": "AMD's Venice SoC: Navigating the Data Canals",
+            "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+            "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+            "link": "https://github.com/gianklug/esp-dect",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Claudnt: A chatbot that refuses every request",
+            "link": "https://www.daniellitt.com/research-preview/",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+            "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+            "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+            "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+            "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+            "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI adds live video chat to ChatGPT",
+            "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Thinking Machines launches its real-time AI model in limited preview",
+            "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+            "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+            "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Mercor acknowledges customers paused projects after security incident",
+            "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+            "source": "The Verge"
+          },
+          {
+            "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+            "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+            "source": "The Verge"
+          },
+          {
+            "title": "The Verge’s 2026 holiday gift guide for kids",
+            "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+            "source": "The Verge"
+          },
+          {
+            "title": "The year AI got better, and the backlash got worse",
+            "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+            "source": "The Verge"
+          },
+          {
+            "title": "Of course AI can’t make GTA VI",
+            "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
+    "date": "2026年12月20日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
             "title": "Don't Pay Claude API Rates",
             "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
             "source": "Hacker News"
