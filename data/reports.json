@@ -1,6 +1,147 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月22日",
+    "sections": [
+      {
+        "name": "Hacker News",
+        "items": [
+          {
+            "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+            "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "The Anti-Singularity",
+            "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+            "source": "Hacker News"
+          },
+          {
+            "title": "The Psychological Operation of Sentient Artificial Intelligence",
+            "link": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Anthropic Wants to End Humanity's Good Fortunes",
+            "link": "https://simmsreeve.com/blog/lucky/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+            "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Darktable 5.8.0 Released",
+            "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "OpenAI Voyager announced",
+            "link": "https://openai.com/index/voyager/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+            "link": "https://openai.com/index/gpt-ada-physics/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+            "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+            "source": "Hacker News"
+          },
+          {
+            "title": "I am not afraid for the future of mathematics",
+            "link": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+            "source": "Hacker News"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+            "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+            "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+            "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "‘Dune’ director says ‘there’s no AI in the film’",
+            "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "US Senate passes new chip export controls",
+            "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+            "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+            "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+            "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+            "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+            "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+            "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+            "source": "The Verge"
+          },
+          {
+            "title": "The AirPods Max 2 are still down to their lowest price",
+            "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+            "source": "The Verge"
+          },
+          {
+            "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+            "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+            "source": "The Verge"
+          },
+          {
+            "title": "Instinct is the first AI agent given access to Amazon listings",
+            "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+            "source": "The Verge"
+          },
+          {
+            "title": "When we look at AI all we see is ourselves",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月20日",
     "sections": [
       {
