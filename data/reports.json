@@ -1,6 +1,92 @@
 [
   {
     "title": "TechPulse",
+    "date": "2026年12月23日",
+    "sections": [
+      {
+        "name": "Tech",
+        "items": [
+          {
+            "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+            "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Are we in the middle of the next crypto war?",
+            "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+            "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+            "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+            "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+            "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+            "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Another AI employee leaves Google over frontier pacing concerns",
+            "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+            "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Proton takes on Google Translate with a privacy-focused translation service",
+            "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+            "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+            "source": "The Verge"
+          },
+          {
+            "title": "Cheap stuff that doesn’t suck, take 4",
+            "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+            "source": "The Verge"
+          },
+          {
+            "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+            "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+            "source": "The Verge"
+          },
+          {
+            "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+            "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+            "source": "The Verge"
+          },
+          {
+            "title": "Xbox is down, stopping users from signing in and playing games",
+            "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TechPulse",
     "date": "2026年12月22日",
     "sections": [
       {
